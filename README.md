@@ -1,0 +1,68 @@
+# AI Quest Privacy Notice
+
+Effective date: November 19, 2026. This notice describes **AI Quest** (**AI Quest: Learn AI Vocabulary**) version 1.0 for iOS.
+
+AI Quest is developed by Wesley Keetch. Privacy questions can be sent to [weskcode@duck.com](mailto:weskcode@duck.com).
+
+## Summary
+
+AI Quest is a free, offline-first learning app. It collects **no personal data**, requires **no account or sign-in**, contains **no ads or in-app purchases**, includes **no third-party analytics or tracking SDKs**, and operates **no backend server**.
+
+## What the app stores on your device
+
+All learning data stays locally on your iPhone:
+
+- **Learning progress and history** (stored locally with SwiftData): XP, current and longest streaks, streak freezes, daily study minutes, per-concept mastery stages, quiz attempt history, spaced-repetition review dates, and earned badges.
+- **App preferences** (stored locally): daily goal length (5, 10, or 15 minutes), reminder toggle and reminder time, and haptics preference.
+- **Widget summary** (stored locally in an on-device App Group container shared only between AI Quest and its **AI Quest Progress** Home Screen widget): streak count, daily goal progress, and count of due reviews.
+
+The entire curriculum (7 learning paths, 63 concepts, and 315 questions) is bundled inside the app. AI Quest does not make network requests during normal use and works completely offline, including in Airplane Mode.
+
+## Reminders and Home Screen widget
+
+Reminders are optional local notifications scheduled on your iPhone using Apple's User Notifications framework. AI Quest does not operate a remote push-notification server or collect push tokens. Depending on your iOS notification preview settings, reminder text may appear on your Lock Screen.
+
+The **AI Quest Progress** Home Screen widget displays your saved streak, daily goal progress, and due review count directly on your Home Screen. iOS controls notification delivery and widget refresh timing.
+
+## Exporting and importing your progress
+
+In **Settings → Your data**, you can choose **Export Progress** to save a plain JSON file (`AIQuestProgress.json`) of your local learning progress and preferences using the standard iOS document sheet, or **Import Progress** to load a JSON backup you select.
+
+AI Quest only accesses the specific file you choose. Where you store or share an exported file (for example, local Files storage, iCloud Drive, or another app) is under your control and subject to that storage provider's privacy terms.
+
+## External links
+
+**Settings → About AI Quest** includes an attribution link to the public `dictionary-of-ai-coding` repository on GitHub. Tapping that link opens it outside the app in Safari or your default handler; AI Quest does not transmit app data when you open external links.
+
+## No tracking, advertising, or third-party SDKs
+
+AI Quest does not track you across apps or websites, does not use advertising identifiers, does not include third-party SDKs, and does not sell, share, or transmit your learning data to the developer or any third party.
+
+## Apple, App Store, and TestFlight
+
+When you download AI Quest from the App Store or test it via TestFlight, Apple may collect crash reports, diagnostics, or feedback according to your iOS privacy and analytics settings and Apple's own privacy policies:
+
+- [Apple Privacy Policy](https://www.apple.com/legal/privacy/)
+- [TestFlight and Privacy](https://www.apple.com/legal/privacy/data/en/test-flight/)
+
+Data handled by Apple is separate from AI Quest's local on-device storage and is governed by Apple's terms and retention policies.
+
+## Support and public GitHub repositories
+
+The [AI Quest Support repository](https://github.com/weskcode/aiquest-support) and this privacy notice are hosted on GitHub. GitHub processes visits and account activity under the [GitHub General Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
+Issues posted to the public support repository are visible to everyone. Share only what is needed to describe your issue, and do not post personal details or private files publicly. For private questions or privacy inquiries, email [weskcode@duck.com](mailto:weskcode@duck.com).
+
+## Retention, deletion, and your choices
+
+Your learning progress stays on your iPhone until you reset it or remove the app:
+
+- **Reset Progress** (**Settings → Your data → Reset Progress**): Permanently clears your local XP, streak, mastery, daily activity, and earned badges on the device after confirmation.
+- **Reminders**: Turn off **Daily reminder** in AI Quest **Settings**, or revoke notification permission in iOS **Settings**.
+- **Uninstall**: Deleting AI Quest from your iPhone removes its local SwiftData database and App Group widget summary. (Local app data may be included in iOS device backups depending on your iOS backup settings.)
+
+Because the developer does not receive or store your learning data on any server, there are no developer-held user accounts or server records to delete.
+
+## Changes and contact
+
+This notice will be updated if AI Quest's data practices change, with the effective date updated at the top. For questions about this notice, contact [weskcode@duck.com](mailto:weskcode@duck.com).
