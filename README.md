@@ -30,7 +30,9 @@ The entire curriculum (7 learning paths, 63 concepts, and 315 questions) is bund
 
 Reminders are optional local notifications scheduled on your iPhone using Apple's User Notifications framework. AI Quest does not operate a remote push-notification server or collect push tokens. Depending on your iOS notification preview settings, reminder text may appear on your Lock Screen.
 
-The AI Quest Progress widget displays your saved streak, daily goal progress, and due review count directly on your Home Screen. iOS controls notification delivery and widget refresh timing.
+If notifications are turned off for AI Quest, the Notifications section of AI Quest's Settings offers an Open iOS Settings button. It opens iOS Settings and sends no data.
+
+The AI Quest Progress widget shows your streak, daily goal progress, course progress, and either your reviews due or the next concept on your Home Screen. Lock Screen widgets show your streak. iOS controls notification delivery and widget refresh timing.
 
 ## Exporting and importing your progress
 
@@ -40,7 +42,7 @@ AI Quest only accesses the specific file you choose. Where you store or share an
 
 ## External links
 
-Settings > About AI Quest includes an attribution link to the public `dictionary-of-ai-coding` repository on GitHub. Tapping that link opens it in Safari or your default browser. If notifications are turned off for AI Quest, Settings also offers a button that opens iOS Settings. AI Quest sends no app data when you use either one.
+Settings > About AI Quest includes an attribution link to the public `dictionary-of-ai-coding` repository on GitHub. Tapping that link opens it in Safari or your default browser. AI Quest sends no app data when you open it.
 
 ## No tracking, advertising, or third-party SDKs
 
@@ -65,7 +67,7 @@ Issues posted to the public support repository are visible to everyone. Share on
 
 Your learning progress stays on your iPhone until you reset it or remove the app:
 
-- Reset Progress, in Settings > Your data, permanently clears your local XP, streak, mastery, daily activity, and earned badges on the device after confirmation.
+- Reset Progress, in Settings > Your data, permanently clears your local XP, streaks, streak freezes, mastery, daily activity, quiz attempt history, and earned badges after you confirm.
 - To stop reminders, turn off Daily reminder in AI Quest's Settings, or turn off notifications for AI Quest in iOS Settings.
 - Deleting AI Quest from your iPhone removes its local SwiftData database and App Group widget summary. (Local app data may be included in iOS device backups depending on your iOS backup settings.)
 
@@ -77,7 +79,7 @@ AI Quest is rated 4+. It collects no personal information from anyone, including
 
 ## Your rights
 
-The developer receives no data from AI Quest, so it holds nothing about you to access, correct, export, or delete. Your progress stays on your iPhone, where you can export it, reset it, or delete the app. If you have a privacy question or request, email [weskcode@duck.com](mailto:weskcode@duck.com).
+The app sends the developer no data, so the developer holds no app data about you to access, correct, export, or delete. Your progress stays on your iPhone, where you can export it, reset it, or delete the app. If you email the developer, your message is used only to reply to you. For a privacy question or request, email [weskcode@duck.com](mailto:weskcode@duck.com).
 
 ## Changes and contact
 
